@@ -8,8 +8,6 @@
 	untrackedCache = true
 [column]
 	ui = auto
-[merge]
-	log = true
 [apply]
 	whitespace = fix
 [help]
